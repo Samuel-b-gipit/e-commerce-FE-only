@@ -1,0 +1,293 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--paper);
+  transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease), backdrop-filter 0.4s;
+}
+
+.nav.scrolled {
+  background: rgba(245, 242, 237, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 2px 20px rgba(14, 12, 10, 0.07);
+  border-bottom: 1px solid rgba(14, 12, 10, 0.07);
+}
+
+/* ── Main bar ── */
+.mainBar {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 70px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: flex-end;
+}
+
+/* ── Logo ── */
+.logo {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.logo:hover { color: var(--gold-dim); }
+
+/* ── Desktop links ── */
+.desktopLinks {
+  display: flex;
+  gap: 28px;
+}
+
+.navLink {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+  transition: color 0.2s;
+}
+
+.navLink:hover { color: var(--ink); }
+
+/* ── Icon buttons ── */
+.iconBtn {
+  font-size: 18px;
+  color: var(--slate);
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.iconBtn:hover { color: var(--ink); }
+
+/* Wishlist icon link */
+.iconBtnLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--slate);
+  transition: color 0.2s;
+}
+
+.iconBtnLink:hover { color: var(--ink); }
+
+.heartIcon {
+  width: 19px;
+  height: 19px;
+  fill: transparent;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  transition: fill 0.2s, stroke 0.2s;
+}
+
+.iconBtnLink:hover .heartIcon {
+  fill: rgba(212, 168, 154, 0.2);
+  stroke: var(--ink);
+}
+
+/* Cart bag icon */
+.cartBtn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--slate);
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.cartBtn:hover { color: var(--ink); }
+
+.bagIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -9px;
+  background: var(--gold);
+  color: var(--ink);
+  border-radius: 50%;
+  width: 17px;
+  height: 17px;
+  font-size: 9.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Active nav link */
+.navLinkActive {
+  color: var(--ink) !important;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 1px;
+}
+
+/* Search submit button */
+.searchSubmit {
+  font-size: 18px;
+  color: var(--slate);
+  transition: color 0.2s;
+  flex-shrink: 0;
+  padding: 0 4px;
+}
+
+.searchSubmit:hover { color: var(--ink); }
+
+/* ── Mobile menu button ── */
+.mobileMenuBtn {
+  font-size: 22px;
+  color: var(--ink);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Category strip ── */
+.categoryStrip {
+  border-top: 1px solid rgba(14, 12, 10, 0.06);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.categoryStrip::-webkit-scrollbar { display: none; }
+
+.categoryInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: flex;
+  gap: 0;
+  white-space: nowrap;
+}
+
+.catBtn {
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+  padding: 11px 18px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.catBtn:hover {
+  color: var(--ink);
+  border-bottom-color: var(--gold);
+}
+
+.catBtnActive {
+  color: var(--ink);
+  border-bottom-color: var(--gold);
+  font-weight: 500;
+}
+
+.mobileCatLabel {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding: 8px var(--gutter) 4px;
+}
+
+/* ── Mobile menu ── */
+.mobileMenu {
+  background: var(--paper);
+  border-top: 1px solid rgba(14, 12, 10, 0.08);
+  padding: 16px 0 24px;
+  animation: fadeUp 0.3s var(--ease);
+}
+
+.mobileLink {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 11px var(--gutter);
+  font-size: 14px;
+  color: var(--slate);
+  letter-spacing: 0.06em;
+  transition: color 0.2s;
+}
+
+.mobileLink:hover { color: var(--ink); }
+
+.mobileDivider {
+  height: 1px;
+  background: rgba(14, 12, 10, 0.07);
+  margin: 10px var(--gutter);
+}
+
+/* ── Search overlay ── */
+.searchOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(14, 12, 10, 0.55);
+  z-index: 500;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 90px;
+  animation: fadeIn 0.25s var(--ease);
+  backdrop-filter: blur(4px);
+}
+
+.searchBox {
+  background: var(--paper);
+  width: min(560px, 90vw);
+  border-radius: 3px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-xl);
+}
+
+.searchIcon {
+  color: var(--mist);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 15px;
+  color: var(--ink);
+  padding: 18px 0;
+  outline: none;
+}
+
+.searchInput::placeholder { color: var(--mist); }
+
+.searchClose {
+  font-size: 22px;
+  color: var(--mist);
+  transition: color 0.2s;
+  flex-shrink: 0;
+}
+
+.searchClose:hover { color: var(--ink); }

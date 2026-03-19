@@ -1,0 +1,184 @@
+/* ─── DESIGN TOKENS ──────────────────────────────────────────────────────── */
+:root {
+  --ink: #0e0c0a;
+  --paper: #f5f2ed;
+  --cream: #ede9e1;
+  --gold: #c9a84c;
+  --gold-light: #e8d49a;
+  --gold-dim: #8b6f2e;
+  --blush: #d4a89a;
+  --slate: #5c5750;
+  --mist: #a39e97;
+  --white: #faf9f7;
+  --error: #c05c3a;
+
+  --shadow-sm: 0 2px 12px rgba(14, 12, 10, 0.07);
+  --shadow: 0 4px 24px rgba(14, 12, 10, 0.10);
+  --shadow-lg: 0 12px 48px rgba(14, 12, 10, 0.16);
+  --shadow-xl: 0 24px 80px rgba(14, 12, 10, 0.22);
+
+  --radius: 2px;
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+
+  --max-width: 1280px;
+  --gutter: 32px;
+}
+
+/* ─── RESET ───────────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 14px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--gold-light);
+  color: var(--ink);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* ─── SCROLLBAR ───────────────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dim);
+  border-radius: 2px;
+}
+
+/* ─── UTILITY ─────────────────────────────────────────────────────────────── */
+.serif {
+  font-family: var(--font-display);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.label {
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-family: var(--font-body);
+}
+
+/* ─── ANIMATIONS ──────────────────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to   { background-position: 200% 0; }
+}
+
+@keyframes cartBounce {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.35); }
+  60%  { transform: scale(0.88); }
+  100% { transform: scale(1); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── ANIMATION CLASSES ───────────────────────────────────────────────────── */
+.anim-fade-up        { animation: fadeUp 0.7s var(--ease) both; }
+.anim-fade-up-d1     { animation: fadeUp 0.7s var(--ease) 0.10s both; }
+.anim-fade-up-d2     { animation: fadeUp 0.7s var(--ease) 0.20s both; }
+.anim-fade-up-d3     { animation: fadeUp 0.7s var(--ease) 0.32s both; }
+.anim-fade-up-d4     { animation: fadeUp 0.7s var(--ease) 0.46s both; }
+.anim-fade-in        { animation: fadeIn 0.5s var(--ease) both; }
+
+/* ─── SKELETON ────────────────────────────────────────────────────────────── */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--cream) 25%,
+    var(--paper) 50%,
+    var(--cream) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius);
+}
+
+/* ─── CART BADGE ──────────────────────────────────────────────────────────── */
+.cart-badge-bounce {
+  animation: cartBounce 0.45s var(--ease);
+}
+
+/* ─── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  :root { --gutter: 20px; }
+  .hide-mobile  { display: none !important; }
+}
+
+@media (min-width: 769px) {
+  .hide-desktop { display: none !important; }
+}

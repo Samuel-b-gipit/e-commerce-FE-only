@@ -1,0 +1,39 @@
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(250, 249, 247, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(14, 12, 10, 0.08);
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  flex-shrink: 0;
+}
+
+.btn:hover {
+  background: var(--white);
+  transform: scale(1.1);
+  box-shadow: 0 4px 16px rgba(14, 12, 10, 0.12);
+}
+
+.heart {
+  width: 16px;
+  height: 16px;
+  fill: transparent;
+  stroke: var(--slate);
+  stroke-width: 1.8;
+  transition: fill 0.25s, stroke 0.25s, transform 0.3s;
+}
+
+/* Wishlisted state */
+.active .heart {
+  fill: var(--blush);
+  stroke: var(--blush);
+  transform: scale(1.1);
+}
+
+.active {
+  background: var(--white);
+}

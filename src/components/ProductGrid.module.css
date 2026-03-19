@@ -1,0 +1,103 @@
+.section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 60px var(--gutter) 80px;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 300;
+  color: var(--ink);
+}
+
+.sortSelect {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(14, 12, 10, 0.15);
+  background: var(--white);
+  color: var(--ink);
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  transition: border-color 0.2s;
+}
+
+.sortSelect:hover { border-color: var(--ink); }
+
+/* ── Grid ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* ── Skeleton card ── */
+.skeletonCard {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--white);
+}
+
+.skeletonImage {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+}
+
+.skeletonInfo {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--white);
+}
+
+.skeletonLine {
+  border-radius: 3px;
+}
+
+/* ── Empty state ── */
+.empty {
+  text-align: center;
+  padding: 80px 0;
+  color: var(--mist);
+}
+
+.emptyIcon {
+  display: block;
+  font-size: 52px;
+  opacity: 0.18;
+  margin-bottom: 18px;
+}
+
+.emptyTitle {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--slate);
+  margin-bottom: 8px;
+}
+
+.emptySub {
+  font-size: 13px;
+}

@@ -1,0 +1,182 @@
+/* ── Scroll-triggered visibility ── */
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+
+.card {
+  cursor: pointer;
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: box-shadow 0.4s var(--ease), transform 0.4s var(--ease), opacity 0.6s var(--ease);
+}
+
+.hovered {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-6px);
+}
+
+/* ── Image ── */
+.imageWrap {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.imageZoomed {
+  transform: scale(1.07);
+}
+
+/* ── Wishlist button ── */
+.wishlistBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.wishlistBtnVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Badge ── */
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 10px;
+  border-radius: 1px;
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  /* default */
+  background: var(--paper);
+  color: var(--slate);
+}
+
+.badge--bestseller { background: var(--paper); color: var(--slate); }
+.badge--new        { background: var(--gold); color: var(--ink); }
+.badge--limited    { background: var(--ink); color: var(--gold-light); }
+.badge--cultclassic{ background: var(--blush); color: var(--ink); }
+.badge--editorspick{ background: var(--ink); color: var(--gold-light); }
+
+/* ── Sold out ── */
+.soldOutOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(245, 242, 237, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.soldOutOverlay span {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+/* ── Quick add ── */
+.quickAdd {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transform: translateY(100%);
+  transition: transform 0.4s var(--ease);
+}
+
+.quickAddVisible {
+  transform: translateY(0);
+}
+
+.quickAddBtn {
+  width: 100%;
+  padding: 14px;
+  background: rgba(14, 12, 10, 0.88);
+  color: var(--white);
+  backdrop-filter: blur(8px);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.25s, color 0.25s;
+}
+
+.quickAddAdded {
+  background: var(--ink);
+  color: var(--gold);
+}
+
+/* ── Info ── */
+.info {
+  padding: 18px 18px 20px;
+}
+
+.category {
+  font-size: 10px;
+  color: var(--mist);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.reviewCount {
+  font-size: 11px;
+  color: var(--mist);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.originalPrice {
+  font-size: 13px;
+  color: var(--mist);
+  text-decoration: line-through;
+}

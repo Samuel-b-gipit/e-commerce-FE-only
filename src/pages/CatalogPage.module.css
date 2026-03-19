@@ -1,0 +1,95 @@
+.page {
+  min-height: 70vh;
+}
+
+/* ── Page header ── */
+.pageHeader {
+  background: var(--cream);
+  border-bottom: 1px solid rgba(14, 12, 10, 0.07);
+  padding: 64px 0 52px;
+}
+
+.pageHeaderInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  text-align: center;
+  animation: fadeUp 0.6s var(--ease) both;
+}
+
+.eyebrow {
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.pageTitle {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.pageDesc {
+  font-size: 15px;
+  color: var(--slate);
+  max-width: 400px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── Filter bar ── */
+.filterBar {
+  border-bottom: 1px solid rgba(14, 12, 10, 0.07);
+  background: var(--paper);
+  position: sticky;
+  top: 108px; /* below navbar */
+  z-index: 100;
+}
+
+.filterBarInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.filterBarInner::-webkit-scrollbar { display: none; }
+
+.filterPill {
+  flex-shrink: 0;
+  padding: 8px 18px;
+  border: 1px solid rgba(14, 12, 10, 0.14);
+  border-radius: 40px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--slate);
+  background: transparent;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+
+.filterPill:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.filterPillActive {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+.filterPillActive:hover {
+  background: var(--gold-dim);
+  border-color: var(--gold-dim);
+  color: var(--white);
+}

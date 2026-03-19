@@ -1,0 +1,185 @@
+// ─── PRODUCT DATA ─────────────────────────────────────────────────────────────
+// In a real repo, images would live in /public/images/ and be referenced as
+// '/images/oud-noir.jpg'. We use Unsplash URLs here as placeholder stand-ins.
+
+export const PRODUCTS = [
+  {
+    id: 1,
+    name: 'Oud Noir Parfum',
+    category: 'Fragrance',
+    price: 320,
+    originalPrice: 420,
+    rating: 4.9,
+    reviews: 214,
+    badge: 'Bestseller',
+    description:
+      'An intoxicating blend of dark oud, smoked vetiver, and aged leather. Worn by those who leave rooms unforgettable.',
+    details: [
+      '50ml Eau de Parfum',
+      'Long-lasting 12+ hours',
+      'Hand-blown glass bottle',
+      'Free engraving available',
+    ],
+    colors: ['#1a0a00', '#3d1a00', '#6b3a1f'],
+    img: 'https://images.unsplash.com/photo-1541643600914-78b084683702?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1541643600914-78b084683702?w=900&q=85',
+      'https://images.unsplash.com/photo-1592945403407-9caf930b4f01?w=900&q=85',
+      'https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=900&q=85',
+    ],
+    inStock: true,
+    featured: true,
+  },
+  {
+    id: 2,
+    name: 'Silk Cashmere Wrap',
+    category: 'Accessories',
+    price: 485,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 89,
+    badge: 'New',
+    description:
+      'Woven from the finest Grade-A Mongolian cashmere. Impossibly soft, timelessly structured.',
+    details: [
+      '100% Grade-A Cashmere',
+      '200cm × 70cm',
+      'Hand-finished edges',
+      'Dry clean only',
+    ],
+    colors: ['#c9b8a8', '#8b7355', '#2c2016'],
+    img: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=85',
+      'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&q=85',
+      'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900&q=85',
+    ],
+    inStock: true,
+    featured: true,
+  },
+  {
+    id: 3,
+    name: 'Tourbillon Watch',
+    category: 'Watches',
+    price: 12400,
+    originalPrice: null,
+    rating: 5.0,
+    reviews: 32,
+    badge: 'Limited',
+    description:
+      'Swiss-made mechanical movement. 72-hour power reserve. A horological masterwork for collectors.',
+    details: [
+      'Swiss ETA Movement',
+      'Sapphire crystal glass',
+      '316L stainless steel',
+      'Water resistant 50m',
+    ],
+    colors: ['#c0c0c0', '#1c1c1e', '#8b6f2e'],
+    img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=85',
+      'https://images.unsplash.com/photo-1548171915-ded39543d290?w=900&q=85',
+      'https://images.unsplash.com/photo-1594534475808-b18fc33b045e?w=900&q=85',
+    ],
+    inStock: true,
+    featured: false,
+  },
+  {
+    id: 4,
+    name: 'Leather Folio Case',
+    category: 'Leather Goods',
+    price: 195,
+    originalPrice: 240,
+    rating: 4.7,
+    reviews: 156,
+    badge: null,
+    description:
+      'Full-grain vegetable-tanned leather. Ages beautifully. Holds cards, notes, and everything essential.',
+    details: [
+      'Full-grain leather',
+      'Hand-stitched edges',
+      '8 card slots + 2 pockets',
+      'Ages to a rich patina',
+    ],
+    colors: ['#4a2c0a', '#1a0a00', '#8b6f2e'],
+    img: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=900&q=85',
+      'https://images.unsplash.com/photo-1583394838336-acd977736f90?w=900&q=85',
+      'https://images.unsplash.com/photo-1512909006721-3d6018887383?w=900&q=85',
+    ],
+    inStock: true,
+    featured: false,
+  },
+  {
+    id: 5,
+    name: 'Marble & Brass Tray',
+    category: 'Home',
+    price: 275,
+    originalPrice: null,
+    rating: 4.9,
+    reviews: 67,
+    badge: "Editor's Pick",
+    description:
+      'Carrara marble with hand-polished brass handles. A statement piece for the considered home.',
+    details: [
+      'Carrara marble',
+      'Hand-polished brass',
+      '30cm × 20cm',
+      'Wipe clean only',
+    ],
+    colors: ['#e8e4dc', '#c9a84c', '#5c5750'],
+    img: 'https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=900&q=85',
+      'https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=900&q=85',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=85',
+    ],
+    inStock: false,
+    featured: false,
+  },
+  {
+    id: 6,
+    name: 'Bergamot Body Oil',
+    category: 'Wellness',
+    price: 88,
+    originalPrice: null,
+    rating: 4.8,
+    reviews: 312,
+    badge: 'Cult Classic',
+    description:
+      'Cold-pressed jojoba with Calabrian bergamot. Absorbs in seconds. Skin that glows, naturally.',
+    details: [
+      '100ml glass dropper',
+      'Cold-pressed jojoba base',
+      '0% synthetic fragrance',
+      'Vegan & cruelty-free',
+    ],
+    colors: ['#f5e6c8', '#e8c87a', '#a0845c'],
+    img: 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900&q=85',
+      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=900&q=85',
+      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=900&q=85',
+    ],
+    inStock: true,
+    featured: true,
+  },
+]
+
+export const CATEGORIES = [
+  'All',
+  'Fragrance',
+  'Accessories',
+  'Watches',
+  'Leather Goods',
+  'Home',
+  'Wellness',
+]
+
+export const ANNOUNCEMENTS = [
+  'Complimentary shipping on all orders over $200',
+  'New arrivals: Spring Atelier Collection',
+  'Personalised engraving available on select pieces',
+  'Exclusive members early access — Join now',
+]
